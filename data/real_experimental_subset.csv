@@ -1,0 +1,201 @@
+image_index,patient_id,finding_labels,image_path,split,seed
+00000013_000.png,13,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000013_000.png,official_real_nih_test_subset,42
+00000032_000.png,32,Cardiomegaly,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000032_000.png,official_real_nih_test_subset,42
+00000041_003.png,41,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000041_003.png,official_real_nih_test_subset,42
+00000072_000.png,72,Atelectasis,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000072_000.png,official_real_nih_test_subset,42
+00000092_000.png,92,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000092_000.png,official_real_nih_test_subset,42
+00000116_000.png,116,Cardiomegaly,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000116_000.png,official_real_nih_test_subset,42
+00000147_000.png,147,Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000147_000.png,official_real_nih_test_subset,42
+00000149_000.png,149,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000149_000.png,official_real_nih_test_subset,42
+00000150_000.png,150,Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000150_000.png,official_real_nih_test_subset,42
+00000181_000.png,181,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000181_000.png,official_real_nih_test_subset,42
+00000193_000.png,193,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000193_000.png,official_real_nih_test_subset,42
+00000211_000.png,211,Cardiomegaly,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000211_000.png,official_real_nih_test_subset,42
+00000218_000.png,218,Infiltration|Pneumonia,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000218_000.png,official_real_nih_test_subset,42
+00000246_000.png,246,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000246_000.png,official_real_nih_test_subset,42
+00000284_004.png,284,Cardiomegaly|Hernia,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000284_004.png,official_real_nih_test_subset,42
+00000344_000.png,344,Consolidation|Infiltration|Mass|Pleural_Thickening,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000344_000.png,official_real_nih_test_subset,42
+00000370_000.png,370,Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000370_000.png,official_real_nih_test_subset,42
+00000377_000.png,377,Cardiomegaly,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000377_000.png,official_real_nih_test_subset,42
+00000398_000.png,398,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000398_000.png,official_real_nih_test_subset,42
+00000457_000.png,457,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000457_000.png,official_real_nih_test_subset,42
+00000461_001.png,461,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000461_001.png,official_real_nih_test_subset,42
+00000467_000.png,467,Atelectasis|Consolidation,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000467_000.png,official_real_nih_test_subset,42
+00000468_000.png,468,Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000468_000.png,official_real_nih_test_subset,42
+00000506_000.png,506,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000506_000.png,official_real_nih_test_subset,42
+00000533_000.png,533,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000533_000.png,official_real_nih_test_subset,42
+00000583_000.png,583,Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000583_000.png,official_real_nih_test_subset,42
+00000618_000.png,618,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000618_000.png,official_real_nih_test_subset,42
+00000643_000.png,643,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000643_000.png,official_real_nih_test_subset,42
+00000661_000.png,661,Cardiomegaly,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000661_000.png,official_real_nih_test_subset,42
+00000732_000.png,732,Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000732_000.png,official_real_nih_test_subset,42
+00000733_000.png,733,Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000733_000.png,official_real_nih_test_subset,42
+00000740_000.png,740,Atelectasis|Cardiomegaly,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000740_000.png,official_real_nih_test_subset,42
+00000744_000.png,744,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000744_000.png,official_real_nih_test_subset,42
+00000756_000.png,756,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000756_000.png,official_real_nih_test_subset,42
+00000808_000.png,808,Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000808_000.png,official_real_nih_test_subset,42
+00000830_000.png,830,Atelectasis|Infiltration|Mass,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000830_000.png,official_real_nih_test_subset,42
+00000845_000.png,845,Cardiomegaly,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000845_000.png,official_real_nih_test_subset,42
+00000849_000.png,849,Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000849_000.png,official_real_nih_test_subset,42
+00000865_000.png,865,Pneumothorax,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000865_000.png,official_real_nih_test_subset,42
+00000882_001.png,882,Nodule|Pleural_Thickening,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000882_001.png,official_real_nih_test_subset,42
+00000902_000.png,902,Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000902_000.png,official_real_nih_test_subset,42
+00000948_000.png,948,Cardiomegaly,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000948_000.png,official_real_nih_test_subset,42
+00000997_000.png,997,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00000997_000.png,official_real_nih_test_subset,42
+00001006_000.png,1006,Pneumothorax,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001006_000.png,official_real_nih_test_subset,42
+00001039_000.png,1039,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001039_000.png,official_real_nih_test_subset,42
+00001075_000.png,1075,Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001075_000.png,official_real_nih_test_subset,42
+00001093_001.png,1093,Nodule|Pleural_Thickening,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001093_001.png,official_real_nih_test_subset,42
+00001140_000.png,1140,Atelectasis,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001140_000.png,official_real_nih_test_subset,42
+00001152_000.png,1152,Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001152_000.png,official_real_nih_test_subset,42
+00001153_001.png,1153,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001153_001.png,official_real_nih_test_subset,42
+00001170_000.png,1170,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001170_000.png,official_real_nih_test_subset,42
+00001247_000.png,1247,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001247_000.png,official_real_nih_test_subset,42
+00001248_000.png,1248,Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001248_000.png,official_real_nih_test_subset,42
+00001330_000.png,1330,Cardiomegaly|Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001330_000.png,official_real_nih_test_subset,42
+00001373_000.png,1373,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001373_000.png,official_real_nih_test_subset,42
+00001376_000.png,1376,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001376_000.png,official_real_nih_test_subset,42
+00001437_000.png,1437,Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001437_000.png,official_real_nih_test_subset,42
+00001517_000.png,1517,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001517_000.png,official_real_nih_test_subset,42
+00001534_000.png,1534,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001534_000.png,official_real_nih_test_subset,42
+00001555_002.png,1555,Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001555_002.png,official_real_nih_test_subset,42
+00001558_000.png,1558,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001558_000.png,official_real_nih_test_subset,42
+00001582_000.png,1582,No Finding,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001582_000.png,official_real_nih_test_subset,42
+00001688_000.png,1688,Infiltration|Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001688_000.png,official_real_nih_test_subset,42
+00001736_000.png,1736,Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001736_000.png,official_real_nih_test_subset,42
+00001787_001.png,1787,Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001787_001.png,official_real_nih_test_subset,42
+00001836_000.png,1836,Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001836_000.png,official_real_nih_test_subset,42
+00001900_000.png,1900,Atelectasis,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001900_000.png,official_real_nih_test_subset,42
+00001933_000.png,1933,Consolidation|Pneumonia,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00001933_000.png,official_real_nih_test_subset,42
+00002046_000.png,2046,Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002046_000.png,official_real_nih_test_subset,42
+00002051_000.png,2051,Consolidation,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002051_000.png,official_real_nih_test_subset,42
+00002061_000.png,2061,Nodule|Pleural_Thickening|Pneumonia,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002061_000.png,official_real_nih_test_subset,42
+00002066_000.png,2066,Atelectasis,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002066_000.png,official_real_nih_test_subset,42
+00002106_000.png,2106,Mass|Pleural_Thickening|Pneumothorax,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002106_000.png,official_real_nih_test_subset,42
+00002176_000.png,2176,Infiltration|Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002176_000.png,official_real_nih_test_subset,42
+00002224_000.png,2224,Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002224_000.png,official_real_nih_test_subset,42
+00002300_000.png,2300,Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002300_000.png,official_real_nih_test_subset,42
+00002350_000.png,2350,Atelectasis,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002350_000.png,official_real_nih_test_subset,42
+00002395_000.png,2395,Infiltration|Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002395_000.png,official_real_nih_test_subset,42
+00002417_000.png,2417,Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002417_000.png,official_real_nih_test_subset,42
+00002435_000.png,2435,Cardiomegaly,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002435_000.png,official_real_nih_test_subset,42
+00002509_000.png,2509,Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002509_000.png,official_real_nih_test_subset,42
+00002529_001.png,2529,Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002529_001.png,official_real_nih_test_subset,42
+00002533_002.png,2533,Atelectasis|Edema|Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002533_002.png,official_real_nih_test_subset,42
+00002547_004.png,2547,Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002547_004.png,official_real_nih_test_subset,42
+00002551_000.png,2551,Atelectasis,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002551_000.png,official_real_nih_test_subset,42
+00002570_003.png,2570,Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002570_003.png,official_real_nih_test_subset,42
+00002578_000.png,2578,Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002578_000.png,official_real_nih_test_subset,42
+00002583_002.png,2583,Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002583_002.png,official_real_nih_test_subset,42
+00002665_000.png,2665,Atelectasis,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002665_000.png,official_real_nih_test_subset,42
+00002704_002.png,2704,Atelectasis,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002704_002.png,official_real_nih_test_subset,42
+00002706_001.png,2706,Atelectasis|Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002706_001.png,official_real_nih_test_subset,42
+00002711_000.png,2711,Infiltration|Pneumonia,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002711_000.png,official_real_nih_test_subset,42
+00002722_001.png,2722,Mass,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002722_001.png,official_real_nih_test_subset,42
+00002758_001.png,2758,Nodule|Pleural_Thickening,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002758_001.png,official_real_nih_test_subset,42
+00002763_003.png,2763,Atelectasis,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002763_003.png,official_real_nih_test_subset,42
+00002794_000.png,2794,Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002794_000.png,official_real_nih_test_subset,42
+00002825_002.png,2825,Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002825_002.png,official_real_nih_test_subset,42
+00002856_005.png,2856,Atelectasis|Consolidation,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002856_005.png,official_real_nih_test_subset,42
+00002868_000.png,2868,Atelectasis|Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002868_000.png,official_real_nih_test_subset,42
+00002980_000.png,2980,Infiltration|Pneumonia,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00002980_000.png,official_real_nih_test_subset,42
+00003028_004.png,3028,Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003028_004.png,official_real_nih_test_subset,42
+00003029_002.png,3029,Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003029_002.png,official_real_nih_test_subset,42
+00003062_001.png,3062,Atelectasis|Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003062_001.png,official_real_nih_test_subset,42
+00003064_002.png,3064,Infiltration|Pleural_Thickening,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003064_002.png,official_real_nih_test_subset,42
+00003148_004.png,3148,Atelectasis,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003148_004.png,official_real_nih_test_subset,42
+00003149_000.png,3149,Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003149_000.png,official_real_nih_test_subset,42
+00003233_000.png,3233,Mass|Pneumothorax,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003233_000.png,official_real_nih_test_subset,42
+00003239_000.png,3239,Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003239_000.png,official_real_nih_test_subset,42
+00003333_000.png,3333,Atelectasis|Consolidation|Infiltration|Mass|Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003333_000.png,official_real_nih_test_subset,42
+00003391_001.png,3391,Effusion|Pneumonia,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003391_001.png,official_real_nih_test_subset,42
+00003394_000.png,3394,Atelectasis|Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003394_000.png,official_real_nih_test_subset,42
+00003440_000.png,3440,Atelectasis|Mass,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003440_000.png,official_real_nih_test_subset,42
+00003483_000.png,3483,Cardiomegaly,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003483_000.png,official_real_nih_test_subset,42
+00003529_002.png,3529,Atelectasis,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003529_002.png,official_real_nih_test_subset,42
+00003669_002.png,3669,Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003669_002.png,official_real_nih_test_subset,42
+00003787_002.png,3787,Atelectasis,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003787_002.png,official_real_nih_test_subset,42
+00003789_000.png,3789,Nodule|Pneumonia,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003789_000.png,official_real_nih_test_subset,42
+00003803_002.png,3803,Effusion|Emphysema|Infiltration|Pneumothorax,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003803_002.png,official_real_nih_test_subset,42
+00003894_005.png,3894,Nodule|Pneumonia,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003894_005.png,official_real_nih_test_subset,42
+00003945_002.png,3945,Atelectasis|Pleural_Thickening|Pneumothorax,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003945_002.png,official_real_nih_test_subset,42
+00003973_000.png,3973,Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00003973_000.png,official_real_nih_test_subset,42
+00004188_000.png,4188,Atelectasis,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00004188_000.png,official_real_nih_test_subset,42
+00004296_000.png,4296,Atelectasis|Fibrosis|Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00004296_000.png,official_real_nih_test_subset,42
+00004342_002.png,4342,Cardiomegaly|Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00004342_002.png,official_real_nih_test_subset,42
+00004381_001.png,4381,Cardiomegaly,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00004381_001.png,official_real_nih_test_subset,42
+00004461_000.png,4461,Cardiomegaly,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00004461_000.png,official_real_nih_test_subset,42
+00004526_000.png,4526,Cardiomegaly|Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00004526_000.png,official_real_nih_test_subset,42
+00004533_000.png,4533,Consolidation|Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00004533_000.png,official_real_nih_test_subset,42
+00004534_000.png,4534,Cardiomegaly,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00004534_000.png,official_real_nih_test_subset,42
+00004547_001.png,4547,Mass|Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00004547_001.png,official_real_nih_test_subset,42
+00004578_000.png,4578,Atelectasis,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00004578_000.png,official_real_nih_test_subset,42
+00004625_000.png,4625,Atelectasis|Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00004625_000.png,official_real_nih_test_subset,42
+00004630_000.png,4630,Cardiomegaly,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00004630_000.png,official_real_nih_test_subset,42
+00004808_003.png,4808,Atelectasis|Pneumonia,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00004808_003.png,official_real_nih_test_subset,42
+00004858_001.png,4858,Effusion|Pleural_Thickening|Pneumothorax,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00004858_001.png,official_real_nih_test_subset,42
+00004911_000.png,4911,Mass,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00004911_000.png,official_real_nih_test_subset,42
+00004931_003.png,4931,Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00004931_003.png,official_real_nih_test_subset,42
+00004943_002.png,4943,Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00004943_002.png,official_real_nih_test_subset,42
+00005090_000.png,5090,Cardiomegaly,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00005090_000.png,official_real_nih_test_subset,42
+00005140_000.png,5140,Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00005140_000.png,official_real_nih_test_subset,42
+00005266_001.png,5266,Cardiomegaly,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00005266_001.png,official_real_nih_test_subset,42
+00005353_000.png,5353,Consolidation|Pneumonia,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00005353_000.png,official_real_nih_test_subset,42
+00005416_002.png,5416,Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00005416_002.png,official_real_nih_test_subset,42
+00005532_000.png,5532,Cardiomegaly,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00005532_000.png,official_real_nih_test_subset,42
+00005609_002.png,5609,Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00005609_002.png,official_real_nih_test_subset,42
+00005801_002.png,5801,Pneumothorax,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00005801_002.png,official_real_nih_test_subset,42
+00005827_000.png,5827,Cardiomegaly,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00005827_000.png,official_real_nih_test_subset,42
+00005986_006.png,5986,Consolidation|Effusion|Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00005986_006.png,official_real_nih_test_subset,42
+00006160_007.png,6160,Effusion|Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006160_007.png,official_real_nih_test_subset,42
+00006239_000.png,6239,Consolidation,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006239_000.png,official_real_nih_test_subset,42
+00006271_000.png,6271,Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006271_000.png,official_real_nih_test_subset,42
+00006291_000.png,6291,Consolidation|Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006291_000.png,official_real_nih_test_subset,42
+00006304_006.png,6304,Cardiomegaly|Consolidation|Edema|Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006304_006.png,official_real_nih_test_subset,42
+00006329_004.png,6329,Consolidation,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006329_004.png,official_real_nih_test_subset,42
+00006416_002.png,6416,Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006416_002.png,official_real_nih_test_subset,42
+00006472_003.png,6472,Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006472_003.png,official_real_nih_test_subset,42
+00006481_001.png,6481,Cardiomegaly|Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006481_001.png,official_real_nih_test_subset,42
+00006538_002.png,6538,Pneumothorax,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006538_002.png,official_real_nih_test_subset,42
+00006585_002.png,6585,Mass,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006585_002.png,official_real_nih_test_subset,42
+00006586_000.png,6586,Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006586_000.png,official_real_nih_test_subset,42
+00006674_012.png,6674,Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006674_012.png,official_real_nih_test_subset,42
+00006713_000.png,6713,Effusion|Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006713_000.png,official_real_nih_test_subset,42
+00006717_002.png,6717,Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006717_002.png,official_real_nih_test_subset,42
+00006736_001.png,6736,Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006736_001.png,official_real_nih_test_subset,42
+00006751_000.png,6751,Cardiomegaly|Mass|Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006751_000.png,official_real_nih_test_subset,42
+00006808_002.png,6808,Cardiomegaly,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006808_002.png,official_real_nih_test_subset,42
+00006819_001.png,6819,Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006819_001.png,official_real_nih_test_subset,42
+00006821_001.png,6821,Nodule|Pleural_Thickening,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006821_001.png,official_real_nih_test_subset,42
+00006836_005.png,6836,Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006836_005.png,official_real_nih_test_subset,42
+00006851_002.png,6851,Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006851_002.png,official_real_nih_test_subset,42
+00006889_000.png,6889,Effusion|Mass|Pneumothorax,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006889_000.png,official_real_nih_test_subset,42
+00006912_005.png,6912,Pneumothorax,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006912_005.png,official_real_nih_test_subset,42
+00006948_001.png,6948,Mass,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006948_001.png,official_real_nih_test_subset,42
+00006964_004.png,6964,Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006964_004.png,official_real_nih_test_subset,42
+00006991_007.png,6991,Cardiomegaly,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00006991_007.png,official_real_nih_test_subset,42
+00007017_004.png,7017,Effusion|Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00007017_004.png,official_real_nih_test_subset,42
+00007018_012.png,7018,Cardiomegaly|Effusion|Infiltration|Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00007018_012.png,official_real_nih_test_subset,42
+00007034_006.png,7034,Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00007034_006.png,official_real_nih_test_subset,42
+00007046_007.png,7046,Pneumothorax,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00007046_007.png,official_real_nih_test_subset,42
+00007120_005.png,7120,Mass,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00007120_005.png,official_real_nih_test_subset,42
+00007124_003.png,7124,Effusion|Infiltration,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00007124_003.png,official_real_nih_test_subset,42
+00007322_000.png,7322,Mass,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00007322_000.png,official_real_nih_test_subset,42
+00007417_002.png,7417,Nodule|Pleural_Thickening,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00007417_002.png,official_real_nih_test_subset,42
+00007471_004.png,7471,Pneumothorax,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00007471_004.png,official_real_nih_test_subset,42
+00007519_002.png,7519,Mass,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00007519_002.png,official_real_nih_test_subset,42
+00007629_000.png,7629,Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00007629_000.png,official_real_nih_test_subset,42
+00007632_003.png,7632,Pneumothorax,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00007632_003.png,official_real_nih_test_subset,42
+00007668_004.png,7668,Effusion,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00007668_004.png,official_real_nih_test_subset,42
+00007676_006.png,7676,Pneumothorax,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00007676_006.png,official_real_nih_test_subset,42
+00007735_007.png,7735,Consolidation,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00007735_007.png,official_real_nih_test_subset,42
+00007830_001.png,7830,Consolidation|Mass|Pneumothorax,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00007830_001.png,official_real_nih_test_subset,42
+00007943_004.png,7943,Consolidation|Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00007943_004.png,official_real_nih_test_subset,42
+00008269_007.png,8269,Consolidation,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00008269_007.png,official_real_nih_test_subset,42
+00008291_005.png,8291,Consolidation,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00008291_005.png,official_real_nih_test_subset,42
+00008295_004.png,8295,Pneumothorax,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00008295_004.png,official_real_nih_test_subset,42
+00008383_006.png,8383,Pneumothorax,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00008383_006.png,official_real_nih_test_subset,42
+00008397_002.png,8397,Consolidation,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00008397_002.png,official_real_nih_test_subset,42
+00008522_000.png,8522,Mass|Nodule,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00008522_000.png,official_real_nih_test_subset,42
+00008566_000.png,8566,Mass,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00008566_000.png,official_real_nih_test_subset,42
+00009138_000.png,9138,Mass|Pleural_Thickening,/Users/himanshusharma/Quantum_image/dataset_real_nih/images/00009138_000.png,official_real_nih_test_subset,42

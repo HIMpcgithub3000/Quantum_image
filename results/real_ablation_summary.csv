@@ -1,0 +1,4 @@
+Configuration,PSNR_mean,PSNR_std,SSIM_mean,MSE_mean,MSE_std
+1. Corrupted Input (5% Spikes),18.57,1.78,0.7173,975.35,357.98
+2. Enhancement WITHOUT QMF,19.95,1.96,0.7591,719.8,289.31
+3. Proposed Pipeline WITH QMF,34.99,5.98,0.9924,46.54,65.87
